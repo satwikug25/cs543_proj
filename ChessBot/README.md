@@ -1,0 +1,1 @@
+Refrences: https://github.com/shainisan/real-life-chess-vision/blob/main/project%20outline.png
